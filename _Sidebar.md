@@ -2,6 +2,7 @@
 * [Environmental dangers][environmental-dangers]
 
 * [Medical Beds][medical-Beds]
+* [Medicinal drugs][medicinal-drugs]
 
 
 
@@ -14,3 +15,5 @@
 [environmental-dangers]: https://github.com/AuroraMedCollective/wiki/wiki/Environmental-dangers
 
 [medical-Beds]: https://github.com/AuroraMedCollective/wiki/wiki/Medical-Beds
+
+[medicinal-drugs]: https://github.com/AuroraMedCollective/wiki/wiki/Medicinal-drugs
