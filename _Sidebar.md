@@ -5,6 +5,10 @@
 * [Medicinal drugs][medicinal-drugs]
 
 
+***
+
+* [Journals][journals]
+
 
 
 
@@ -17,3 +21,5 @@
 [medical-Beds]: https://github.com/AuroraMedCollective/wiki/wiki/Medical-Beds
 
 [medicinal-drugs]: https://github.com/AuroraMedCollective/wiki/wiki/Medicinal-drugs
+
+[journals]: https://github.com/AuroraMedCollective/wiki/wiki/Journals
