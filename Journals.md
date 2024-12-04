@@ -1,1 +1,1 @@
-[Exploration and Medical Discovery on Xalor V: A Case Study](https://github.com/AuroraMedCollective/wiki/wiki/Xalor_V)
+[Exploration and Medical Discovery on Xalor V: A Case Study](https://github.com/AuroraMedCollective/wiki/wiki/Exploration-and-Medical-Discovery-on-Xalor-V:-A-Case-Study)
