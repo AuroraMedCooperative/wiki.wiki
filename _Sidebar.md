@@ -1,12 +1,9 @@
 * [Home][home]
-* [Environmental dangers][environmental-dangers]
-
 * [Medical Beds][medical-Beds]
 * [Medicinal drugs][medicinal-drugs]
-
-
 ***
-
+* [Environmental dangers][environmental-dangers]
+***
 * [Journals][journals]
 
 
