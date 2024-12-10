@@ -3,3 +3,5 @@
 [Development of Alphasafe: A Case Study](https://github.com/AuroraMedCollective/wiki/wiki/Development-of-Alphasafe:-A-Case-Study)
 
 [Development of BetaShield: A Case Study](https://github.com/AuroraMedCollective/wiki/wiki/Development-of-BetaShield:-A-Case-Study)
+
+[Radexol: A Lifesaving Stabiliser for High Power Gamma Radiation Exposure](https://github.com/AuroraMedCollective/wiki/wiki/Radexol:-A-Lifesaving-Stabiliser-for-High-Power-Gamma-Radiation-Exposure)
