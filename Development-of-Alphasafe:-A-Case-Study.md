@@ -1,7 +1,8 @@
 ### Introduction
 Alphasafe is a revolutionary treatment that enhances cellular repair mechanisms and neutralizes the ionizing effects of alpha particles. This study chronicles the journey of its development, highlighting the critical milestones and breakthroughs achieved by the pioneering research team.
-Initial Inspiration
-The conceptualization of Alphasafe began in late 27th century  when a group of oncologists and radiologists noticed a pattern of severe tissue inflammation, pain, and increased cancer risks in patients exposed to alpha radiation. Traditional treatments provided limited relief, prompting the need for a novel approach that could address the issue at a cellular level.
+
+### Initial Inspiration
+The conceptualization of Alphasafe began in late 27th century  when a group of oncologists and radiologists noticed a pattern of severe tissue inflammation, pain, and increased cancer risks in patients exposed to alpha radiation while traveling through dense ionic-nebula. Traditional treatments provided limited relief, prompting the need for a novel approach that could address the issue at a cellular level.
 
 ### Research and Development
 #### Identifying the Problem
