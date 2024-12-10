@@ -1,4 +1,3 @@
-All pages in this wiki are works of fiction, do not take any of the products or procedures in these pages as medical advice.
-
+All content on this wiki is purely fictional. None of the products, procedures, or information provided should be considered medical advice.
 
 [AuroraMed Collective](https://robertsspaceindustries.com/orgs/AURORAMED)
