@@ -25,7 +25,7 @@ Betashield exhibit significant reductions in symptoms such as tissue inflammatio
 ### [Purenix](https://github.com/AuroraMedCollective/wiki/wiki/Development-of-Purenix:-A-Case-Study)
 Purenix enhances the body's natural detoxification processes by stimulating the liver's cytochrome P450 enzymes, promoting the breakdown and elimination of POPs. 
 
-### Neuroguard
+### [Neuroguard](https://github.com/AuroraMedCollective/wiki/wiki/Development-of-Neuroguard:-A-Case-Study)
 Developed by Dr. Samuel Clarke Neuroguard works by enhancing neuronal repair mechanisms and neutralizing the toxic effects of neurotoxins.
 
 ### Detoxifyl
