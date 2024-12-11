@@ -9,3 +9,5 @@
 [Radexol: A Lifesaving Stabiliser for High Power Gamma Radiation Exposure](https://github.com/AuroraMedCollective/wiki/wiki/Radexol:-A-Lifesaving-Stabiliser-for-High-Power-Gamma-Radiation-Exposure)
 
 [Development of Purenix: A Case Study](https://github.com/AuroraMedCollective/wiki/wiki/Development-of-Purenix:-A-Case-Study)
+
+[Development of Neuroguard: A Case Study](https://github.com/AuroraMedCollective/wiki/wiki/Development-of-Neuroguard:-A-Case-Study)
