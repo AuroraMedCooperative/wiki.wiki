@@ -22,7 +22,7 @@ Alphasafe works by enhancing cellular repair mechanisms and neutralizing the ion
 ### [Betashield](https://github.com/AuroraMedCollective/wiki/wiki/Development-of-BetaShield:-A-Case-Study)
 Betashield exhibit significant reductions in symptoms such as tissue inflammation, pain, and the risk of cancer development. This breakthrough treatment has been a game-changer in managing the adverse health effects of beta radiation.
 
-### Purenix
+### [Purenix](https://github.com/AuroraMedCollective/wiki/wiki/Development-of-Purenix:-A-Case-Study)
 Purenix enhances the body's natural detoxification processes by stimulating the liver's cytochrome P450 enzymes, promoting the breakdown and elimination of POPs. 
 
 ### Neuroguard
