@@ -13,13 +13,13 @@ Relieves symptoms caused by muscle weakness or respiratory damage, such as a che
 ### Resurgera
 Used to reduce BDL over time as well as alleviate symptoms caused by an overdose
 
-### Radexol 
+### [Radexol](https://github.com/AuroraMedCollective/wiki/wiki/Radexol:-A-Lifesaving-Stabiliser-for-High-Power-Gamma-Radiation-Exposure) 
 Radexol works by repairing DNA damage. Patients treated with Radexol experience a significant reduction in symptoms such as nausea, vomiting, and fatigue.
 
-### Alphasafe
+### [Alphasafe](https://github.com/AuroraMedCollective/wiki/wiki/Development-of-Alphasafe:-A-Case-Study)
 Alphasafe works by enhancing cellular repair mechanisms and neutralizing the ionizing effects of alpha particles. Patients treated with Alphasafe exhibit a marked reduction in symptoms such as tissue inflammation, pain, and the risk of cancer development.
 
-### Betashield
+### [Betashield](https://github.com/AuroraMedCollective/wiki/wiki/Development-of-BetaShield:-A-Case-Study)
 Betashield exhibit significant reductions in symptoms such as tissue inflammation, pain, and the risk of cancer development. This breakthrough treatment has been a game-changer in managing the adverse health effects of beta radiation.
 
 ### Purenix
@@ -30,3 +30,6 @@ Developed by Dr. Samuel Clarke Neuroguard works by enhancing neuronal repair mec
 
 ### Detoxifyl
 Detoxifyl works by chelating heavy metals, binding to them, and facilitating their excretion from the body. 
+
+### [Virasol‐9](https://github.com/AuroraMedCollective/wiki/wiki/Development-of-Virasol%E2%80%909:-A-Case-Study)
+Potent antiviral
