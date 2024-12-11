@@ -11,12 +11,12 @@
 
 
 
-[home]: https://github.com/AuroraMedCollective/wiki/wiki
+[home]: https://github.com/AuroraMedCooperative/wiki/wiki
 
-[environmental-dangers]: https://github.com/AuroraMedCollective/wiki/wiki/Environmental-dangers
+[environmental-dangers]: https://github.com/AuroraMedCooperative/wiki/wiki/Environmental-dangers
 
-[medical-Beds]: https://github.com/AuroraMedCollective/wiki/wiki/Medical-Beds
+[medical-Beds]: https://github.com/AuroraMedCooperative/wiki/wiki/Medical-Beds
 
-[medicinal-drugs]: https://github.com/AuroraMedCollective/wiki/wiki/Medicinal-drugs
+[medicinal-drugs]: https://github.com/AuroraMedCooperative/wiki/wiki/Medicinal-drugs
 
-[journals]: https://github.com/AuroraMedCollective/wiki/wiki/Journals
+[journals]: https://github.com/AuroraMedCooperative/wiki/wiki/Journals
