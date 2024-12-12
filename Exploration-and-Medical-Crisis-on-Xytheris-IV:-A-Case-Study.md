@@ -5,10 +5,11 @@ This journal documents a mission involving the RSI Apollo and later the MISC End
 
 **Date**: 2954-06-15
 
-**Location**: Xytheris IV 
+**Location**: Xytheris IV, Taranis System
 
-Taranis SystemPrimary Vessel: RSI Apollo
-Secondary Vessel: MISC Endeavor (variant: Discovery-Class with medical and science modules)
+**Primary Vessel**: RSI Apollo
+
+**Secondary Vessel**: MISC Endeavor (variant: Discovery-Class with medical and science modules)
 
 ### Phase 1: Initial Assessment
 
