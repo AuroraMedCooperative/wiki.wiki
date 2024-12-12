@@ -3,8 +3,8 @@ This journal documents a mission involving the RSI Apollo and later the MISC End
 
 ### Mission Overview:
 
-##### Date: 2954-06-15
-##### Location: Xytheris IV 
+**Date**: 2954-06-15
+**Location**: Xytheris IV 
 Taranis SystemPrimary Vessel: RSI Apollo
 Secondary Vessel: MISC Endeavor (variant: Discovery-Class with medical and science modules)
 
@@ -29,7 +29,6 @@ Within 48 hours of arrival, infection rates doubled. The colony's improvised qua
 
 ##### Response:
 The Apollo’s captain requested immediate reinforcements from the UEE. The MISC Endeavor was dispatched, retrofitted with additional containment facilities and advanced scientific equipment.
-
 Transition: While awaiting the Endeavor’s arrival, the Apollo administered triage care and established temporary bio-barriers using drone-assisted emitters.
 
 ### Phase 3: Endeavor Deployment
@@ -38,15 +37,12 @@ Transition: While awaiting the Endeavor’s arrival, the Apollo administered tri
 The MISC Endeavor, commanded by a specialized medical and xenobiology crew, arrived with:
 
 Advanced virology labs for in-depth pathogen analysis.
-
 Modular biomes to simulate environmental conditions and test viral responses.
-
 Enhanced quarantine zones to house and isolate infected individuals.
 
 ##### Key Findings:
 
 The virus, named Xalovirus-7, had a dual-phase lifecycle, complicating containment.
-
 * Primary phase: fungal spore-like dispersal in humid environments.
 * Secondary phase: viral replication within mammalian hosts, targeting neurological and circulatory systems.
 
@@ -56,15 +52,11 @@ A breakthrough was achieved by isolating a protein responsible for the virus’s
 ### Phase 4: Resolution
 
 ##### Containment:
-
 Following successful antiviral tests in simulated conditions, the Endeavor’s medical drones dispersed the treatment across infected zones. Colonists showing early-stage symptoms responded positively within 24 hours.
 
 ##### Aftermath:
-
 Infection rates plummeted, and no new cases emerged after antiviral deployment.
-
 The Endeavor’s research team cataloged the virus and its potential for future outbreaks.
-
 The UEE established a permanent research outpost on Xytheris IV to monitor the planet’s biome and prevent similar incidents.
 
 ##### Reflections
