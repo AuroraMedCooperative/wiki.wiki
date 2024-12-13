@@ -1,3 +1,5 @@
+[Medical Crisis on Xytheris IV: A Case Study](https://github.com/AuroraMedCooperative/wiki/wiki/Medical-Crisis-on-Xytheris-IV:-A-Case-Study)
+
 [Exploration and Medical Discovery on Xalor V: A Case Study](https://github.com/AuroraMedCooperative/wiki/wiki/Exploration-and-Medical-Discovery-on-Xalor-V:-A-Case-Study)
 
 [Development of Virasol‐9: A Case Study](https://github.com/AuroraMedCooperative/wiki/wiki/Development-of-Virasol%E2%80%909:-A-Case-Study)
