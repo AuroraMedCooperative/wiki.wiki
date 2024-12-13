@@ -1,3 +1,5 @@
+[Medical Crisis on Xytheris VI: A Case Study in Hemorrhagic Viral Outbreak](https://github.com/AuroraMedCooperative/wiki/wiki/Medical-Crisis-on-Xytheris-VI:-A-Case-Study-in-Hemorrhagic-Viral-Outbreak)
+
 [Medical Crisis on Xytheris IV: A Case Study](https://github.com/AuroraMedCooperative/wiki/wiki/Medical-Crisis-on-Xytheris-IV:-A-Case-Study)
 
 [Exploration and Medical Discovery on Xalor V: A Case Study](https://github.com/AuroraMedCooperative/wiki/wiki/Exploration-and-Medical-Discovery-on-Xalor-V:-A-Case-Study)
