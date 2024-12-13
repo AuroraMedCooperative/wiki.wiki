@@ -17,7 +17,8 @@ Named after Dr. Elira Marenos, who first identified its unique genetic markers, 
 
 Key Characteristics of Marenos Virus:
 
-**Incubation Period**: 18-24 hours.\
+**Latent period**: 18-24 hours.\
+**Incubation Period**: 60-72 hours.\
 **Symptoms**: Late onset of high fever, severe abdominal pain, profuse internal and external bleeding, leading to multi-organ failure.\
 **Transmission**: Waterborne; exacerbated by contaminated drinking supplies and broken infrastructure.\
 **Mortality Rate**: 88% without intervention, decreasing to 34% with advanced medical care.
