@@ -2,7 +2,7 @@
 
 In the year 2954, the RSI Apollo Aeterna was deployed to Xytheris VI following reports of an unexplained outbreak devastating the local population. Initial intelligence suggested the emergence of an unknown pathogen. The subsequent operation, escalating to the utilization of an RSI Endeavor for high-level biocontainment and research, became a textbook study of epidemiological containment and medical response under extreme conditions.
 
-#### Mission Overview:
+### Mission Overview:
 
 **Date**: 2954-08-15\
 **Location**: Tenebra Village, Xytheris VI, Taranis System\
@@ -10,17 +10,17 @@ In the year 2954, the RSI Apollo Aeterna was deployed to Xytheris VI following r
 **Secondary Vessel**: MISC Endeavor, Stellar Bastion
 
 
-#### The Pathogen: Marenos Virus
+### The Pathogen: Marenos Virus
 
 Named after Dr. Elira Marenos, who first identified its unique genetic markers, the Marenos Virus is an aggressive hemorrhagic fever characterized by an extremely rapid increase in viral load prior to symptom presentation. This trait made early detection and isolation efforts particularly challenging, as asymptomatic carriers could unknowingly propagate the infection.
 
 
-#### Key Characteristics of Marenos Virus:
+Key Characteristics of Marenos Virus:
 
-Incubation Period: 18-24 hours.
-Symptoms: Late onset of high fever, severe abdominal pain, profuse internal and external bleeding, leading to multi-organ failure.
-Transmission: Waterborne; exacerbated by contaminated drinking supplies and broken infrastructure.
-Mortality Rate: 88% without intervention, decreasing to 34% with advanced medical care.
+**Incubation **Period: 18-24 hours.\
+**Symptoms**: Late onset of high fever, severe abdominal pain, profuse internal and external bleeding, leading to multi-organ failure.\
+**Transmission**: Waterborne; exacerbated by contaminated drinking supplies and broken infrastructure.\
+**Mortality Rate**: 88% without intervention, decreasing to 34% with advanced medical care.
 
 ### Outbreak Genesis and Initial Response
 
