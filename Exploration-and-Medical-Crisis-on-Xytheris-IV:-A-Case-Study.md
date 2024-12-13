@@ -4,14 +4,11 @@ This journal documents a mission involving the RSI Apollo and later the MISC End
 ### Mission Overview:
 
 **Date**: 2954-06-15
+**Location**: Xytheris IV 
+Taranis SystemPrimary Vessel: RSI Apollo
+Secondary Vessel: MISC Endeavor (variant: Discovery-Class with medical and science modules)
 
-**Location**: Xytheris IV, Taranis System
-
-**Primary Vessel**: RSI Apollo
-
-**Secondary Vessel**: MISC Endeavor (variant: Discovery-Class with medical and science modules)
-
-### Phase 1: Initial Assessment
+### Initial Assessment
 
 ##### Situation:
 The RSI Apollo, piloted by a small medical team, was dispatched to Xytheris IV in response to distress signals from an independent colony. Reports indicated a viral infection spreading at an alarming rate, with initial symptoms resembling influenza but rapidly escalating to multi-organ failure.
@@ -25,7 +22,7 @@ The RSI Apollo, piloted by a small medical team, was dispatched to Xytheris IV i
 ##### Action Taken:
 The Apollo deployed drones to assess environmental factors and gather more samples without risking crew exposure. Initial scans suggested the virus originated from a fungal species native to the planet, likely mutated due to recent seismic activity exposing new biomes.
 
-### Phase 2: Escalation
+### Escalation
 
 ##### Incident:
 Within 48 hours of arrival, infection rates doubled. The colony's improvised quarantine measures failed as the virus exhibited an airborne transmission capability under certain conditions.
@@ -34,7 +31,7 @@ Within 48 hours of arrival, infection rates doubled. The colony's improvised qua
 The Apollo’s captain requested immediate reinforcements from the UEE. The MISC Endeavor was dispatched, retrofitted with additional containment facilities and advanced scientific equipment.
 Transition: While awaiting the Endeavor’s arrival, the Apollo administered triage care and established temporary bio-barriers using drone-assisted emitters.
 
-### Phase 3: Endeavor Deployment
+### Endeavor Deployment
 
 ##### Arrival:
 The MISC Endeavor, commanded by a specialized medical and xenobiology crew, arrived with:
@@ -52,7 +49,7 @@ The virus, named Xalovirus-7, had a dual-phase lifecycle, complicating containme
 ##### Research and Development:
 A breakthrough was achieved by isolating a protein responsible for the virus’s rapid mutation. Using the Endeavor’s synthesis capabilities, the team engineered a prototype antiviral targeting this protein.
 
-### Phase 4: Resolution
+### Resolution
 
 ##### Containment:
 Following successful antiviral tests in simulated conditions, the Endeavor’s medical drones dispersed the treatment across infected zones. Colonists showing early-stage symptoms responded positively within 24 hours.
