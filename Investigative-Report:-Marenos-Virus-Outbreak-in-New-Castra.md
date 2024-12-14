@@ -2,10 +2,6 @@
 
 This report documents the RSI Apollo's investigation into a viral outbreak in New Castra, a remote settlement on the arid moon of Forsythe III. The outbreak, caused by the Marenos Virus, was linked to the town’s water reservoir, resulting in widespread infection and fatalities. Despite comprehensive efforts, the investigation concluded with inconclusive findings regarding the precise source of contamination. Additionally, the need for faster diagnostic protocols was emphasized.
 
-
-***
-
-
 ## Mission Overview
 
 **Date:** 2955-01-25  
@@ -60,8 +56,6 @@ The Marenos Virus displayed an unprecedented rate of replication, with viral loa
 - **Transmission:** Waterborne; exacerbated by contaminated drinking supplies and broken infrastructure  
 - **Mortality Rate:** 88% without intervention, decreasing to 34% with advanced medical care  
 
----
-
 ## Lessons Learned
 
 ### Diagnostic Advancements
@@ -79,8 +73,6 @@ Collaboration with planetary research stations to:
 
 - Investigate environmental factors contributing to viral mutations.  
 - Develop antiviral compounds tailored to Marenos Virus.  
-
----
 
 ## Conclusion
 
