@@ -2,13 +2,9 @@
 
 This report details the emergency response, research efforts, and findings following the outbreak of Marenos Virus in New Arcadia. The RSI Apollo and RSI Endeavor were deployed to provide critical medical support, advanced diagnostic capabilities, and research resources. Marenos Virus, characterized by an exceptionally rapid increase in viral load before symptom presentation, caused widespread infections, with initial cases traced to the city’s water supply. While the precise origin of the contamination remains inconclusive, evidence suggests possible intentional tampering. This report underscores the urgent need for rapid diagnostic advancements and improved contamination response protocols.
 
----
-
 ## Mission Overview
 
 The response to the Marenos Virus outbreak in New Arcadia involved rapid mobilization of medical and research resources to contain the virus, provide care to the affected, and investigate the source of the contamination. The RSI Apollo established triage and treatment centers in critical zones, while the RSI Endeavor provided advanced diagnostic and research support. Key objectives included mitigating the spread of the virus, supporting victims, and identifying the source of the outbreak. The coordinated efforts successfully slowed the progression of the outbreak and highlighted the need for improved diagnostic tools.
-
----
 
 ## Outbreak Genesis and Initial Response
 
@@ -21,8 +17,6 @@ The outbreak began in New Arcadia’s central district, with initial reports of 
 Local authorities declared a public health emergency, advising residents to avoid municipal water sources. The RSI Apollo and Endeavor were deployed to manage the crisis. Medical teams conducted mass screenings, established quarantine zones, and distributed emergency water supplies. Meanwhile, the Endeavor’s research facilities began analyzing patient samples and environmental data to confirm the presence of Marenos Virus in the water supply.
 
 Efforts to contain the outbreak focused on isolating affected individuals and providing advanced medical care to reduce the virus’s high mortality rate. Despite initial challenges, including delayed identification of asymptomatic carriers, coordinated interventions helped stabilize the situation and reduce new infections.
-
----
 
 ## Research and Findings
 
@@ -46,8 +40,6 @@ Environmental testing confirmed the presence of Marenos Virus in key water sourc
 
 To address the high rate of asymptomatic transmission, the Endeavor’s research teams developed a prototype rapid diagnostic test capable of identifying the virus within six hours of infection. While not yet ready for full deployment, the technology represents a significant step toward mitigating future outbreaks.
 
----
-
 ## Lessons Learned
 
 ### Response Efficiency
@@ -65,8 +57,6 @@ The outbreak highlighted significant vulnerabilities in urban water systems, emp
 ### Preparedness and Coordination
 
 Effective collaboration between planetary health authorities, medical teams, and research institutions proved crucial. Expanding joint training programs and simulation exercises will enhance readiness for similar crises.
-
----
 
 ## Conclusion
 
