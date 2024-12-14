@@ -1,4 +1,9 @@
 [Medical Crisis on Xytheris VI: A Case Study in Hemorrhagic Viral Outbreak](https://github.com/AuroraMedCooperative/wiki/wiki/Medical-Crisis-on-Xytheris-VI:-A-Case-Study-in-Hemorrhagic-Viral-Outbreak)
+[Investigative Report: Marenos Virus Outbreak in New Castra](https://github.com/AuroraMedCooperative/wiki/wiki/Investigative-Report:-Marenos-Virus-Outbreak-in-New-Castra)
+[Investigative Report: Marenos Virus Outbreak in New Arcadia](https://github.com/AuroraMedCooperative/wiki/wiki/Investigative-Report:-Marenos-Virus-Outbreak-in-New-Arcadia)
+[Investigative Report: Marenos Virus Outbreaks](https://github.com/AuroraMedCooperative/wiki/wiki/Investigative-Report:-Marenos-Virus-Outbreaks)
+
+---
 
 [Medical Crisis on Xytheris IV: A Case Study](https://github.com/AuroraMedCooperative/wiki/wiki/Medical-Crisis-on-Xytheris-IV:-A-Case-Study)
 
