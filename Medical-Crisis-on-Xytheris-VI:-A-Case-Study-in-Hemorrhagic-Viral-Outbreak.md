@@ -1,10 +1,10 @@
 ### Abstract:
 
-In the year 2954, the RSI Apollo Aeterna was deployed to Xytheris VI following reports of an unexplained outbreak devastating the local population. Initial intelligence suggested the emergence of an unknown pathogen. The subsequent operation, escalating to the utilization of an RSI Endeavor for high-level biocontainment and research, became a textbook study of epidemiological containment and medical response under extreme conditions.
+The RSI Apollo Aeterna was deployed to Xytheris VI following reports of an unexplained outbreak devastating the local population. Initial intelligence suggested the emergence of an unknown pathogen. The subsequent operation, escalating to the utilization of an RSI Endeavor for high-level biocontainment and research, became a textbook study of epidemiological containment and medical response under extreme conditions.
 
 ### Mission Overview:
 
-**Date**: 2954-08-15\
+**Year**: 2950\
 **Location**: Tenebra Village, Xytheris VI, Taranis System\
 **Primary Vessel**: RSI Apollo, Aeterna\
 **Secondary Vessel**: MISC Endeavor, Stellar Bastion
@@ -45,7 +45,7 @@ Within 72 hours, the outbreak’s severity exceeded the Apollo’s capacity. The
 **Quarantine Zones**: Entire sectors of Tenebra Village were cordoned off, with strict enforcement of entry and exit protocols.\
 **Clean Water Supply**: Emergency water purification units were deployed planet-wide.\
 **Vaccination and Antivirals**: Leveraging rapid research, a rudimentary antiviral cocktail was developed, providing partial efficacy.\
-**Public Awareness Campaigns**: Messaging focused on hygiene practices, avoiding untreated water, and recognizing early symptoms.
+**Public Awareness Campaigns**: Messaging focused on hygiene practices, avoiding untreated water, and recognizing symptoms and the need for rapid treatment.
 
 #### Resolution and Aftermath
 
