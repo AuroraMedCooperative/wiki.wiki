@@ -4,9 +4,9 @@ This report documents the RSI Apollo's investigation into a viral outbreak in Ne
 
 ## Mission Overview
 
-**Date:** 2955-01-25  
+**Year:** 2951  
 **Location:** New Castra, Forsythe III, Taranis System  
-**Primary Vessel:** RSI Apollo  
+**Primary Vessel:** RSI Apollo, Aeterna  
 
 The RSI Apollo medical response vessel was dispatched to New Castra following reports of a severe viral outbreak. The mission objectives included identifying the source of the outbreak, providing immediate medical support, and implementing measures to contain the spread. The team’s findings revealed the reservoir as the likely vector of transmission but were unable to determine the exact source of contamination. Recommendations for diagnostic advancements and infrastructure improvements were outlined to prevent future incidents.  
 
@@ -31,7 +31,7 @@ Named after Dr. Elira Marenos, who first identified its unique genetic markers, 
 
 The outbreak’s rapid spread implicated a common source. Interviews and environmental sampling identified the town’s water reservoir as the vector.
 
-- **Water Quality Tests:** Elevated levels of organic material and microbial activity, with the presence of viral RNA consistent with Marenos Virus.  
+- **Water Quality Tests:** Elevated levels of organic material and the presence of viral RNA consistent with Marenos Virus.  
 - **Distribution System:** Sampling at key nodes of the town’s water distribution network indicated widespread contamination.  
 
 #### Inconclusive Source of Contamination
@@ -54,7 +54,7 @@ The Marenos Virus displayed an unprecedented rate of replication, with viral loa
 - **Incubation Period:** 60-72 hours  
 - **Symptoms:** Late onset of high fever, severe abdominal pain, profuse internal and external bleeding, leading to multi-organ failure  
 - **Transmission:** Waterborne; exacerbated by contaminated drinking supplies and broken infrastructure  
-- **Mortality Rate:** 88% without intervention, decreasing to 34% with advanced medical care  
+- **Mortality Rate:** 89% without intervention, decreasing to 34% with advanced medical care  
 
 ## Lessons Learned
 
@@ -76,4 +76,4 @@ Collaboration with planetary research stations to:
 
 ## Conclusion
 
-The Marenos Virus outbreak in New Castra highlighted vulnerabilities in rural settlement infrastructure and emergency response protocols. While the RSI Apollo successfully mitigated the immediate threat, the inconclusive findings regarding the contamination source and the challenges posed by the virus’s rapid progression underscore the need for further research and resource allocation to combat future outbreaks effectively.
+The Marenos Virus outbreak in New Castra highlighted vulnerabilities in rural settlement infrastructure and emergency response protocols. While the Aeterna successfully mitigated the immediate threat, the inconclusive findings regarding the contamination source and the challenges posed by the virus’s rapid progression underscore the need for further research and resource allocation to combat future outbreaks effectively.
